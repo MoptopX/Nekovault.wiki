@@ -31,6 +31,6 @@ Retry-After: 1354
 # Authentication
 Some requests require authentication. To authenticate with the API you must [create an account](https://nekovault.moe/register) and obtain it's token.
 
-To obtain your token through the API jump to Auth Routes. An easier method is to log in to that account and grab the token from your browser's local storage.
+To obtain your token through the API jump to [Auth Routes](https://github.com/MoptopX/Nekovault/wiki/Auth). An easier method is to log in to that account and grab the token from your browser's local storage.
 
 API tokens should be sent in the `Authorization` header of requests.
