@@ -1,6 +1,6 @@
 # Nekovault.moe
 * [Introduction](Introduction)
 * [Structures](Structures)
-* [Common Errors](Common Errors)
-* [Images / Posts](Images / Posts)
+* [Common\nErrors](Common\nErrors)
+* [Images\n/\nPosts](Images\n/\nPosts)
 * [Users](Users)
