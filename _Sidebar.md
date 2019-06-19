@@ -1,2 +1,1 @@
-* [Home](/)
-* [Guide](Introduction.md)
+* [Guide](Introduction)
