@@ -6,7 +6,7 @@ The [Nekovault.moe](http://nekovault.moe) API allows developers to provide the s
 >
 > The Nekovault.moe API is still in development. Breaking changes may happen with little warning
 
-All API request use the base URL https://nekovault.moe/api/{version}/
+All API request use the base URL https://api.nekovault.moe/api/{version}/
 
 | Api Version |Status |
 |--|--|
